@@ -30,8 +30,12 @@ For a complete documentation, visit https://github.com/jlesage/docker-sharry/blo
   </Description>
   <Beta>False</Beta>
   <Project>https://eikek.github.io/sharry/</Project>
-  <Date>2026-11-25</Date>
+  <Date>2026-12-04</Date>
   <Changes>
+###v26.12.1 (2026-12-04)
+- Updated baseimage to version 3.11.14, which brings the following changes:
+  - Rebuild against latest distro images to get security fixes.
+
 ###v26.11.1 (2026-11-25)
 - Updated baseimage to version 3.11.13, now based on Alpine 3.24.
 
