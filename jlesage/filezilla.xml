@@ -34,8 +34,15 @@ For a complete documentation, visit https://github.com/jlesage/docker-filezilla/
   </Description>
   <Beta>False</Beta>
   <Project>https://filezilla-project.org</Project>
-  <Date>2026-11-26</Date>
+  <Date>2026-12-05</Date>
   <Changes>
+###v26.12.1 (2026-12-05)
+- Updated baseimage to version 4.15.3, which brings the following changes:
+  - Fixed web interface failing with an error when the browser reclaims an idle H.264 decoder.
+  - Fixed web interface not painting the newest decoded full-screen frame.
+  - Fixed web interface failing with an error when the browser window is resized.
+  - The underlying distro packages have been updated to get all security updates.
+
 ###v26.11.3 (2026-11-26)
 - Updated baseimage to version 4.15.1, which brings the following changes:
   - Fixed issue that could affect application window display.
